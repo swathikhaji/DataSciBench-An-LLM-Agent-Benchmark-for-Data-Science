@@ -1,0 +1,11 @@
+seaborn
+imbalanced-learn
+reportlab
+wandb
+textdistance
+gensim
+nltk
+datasets
+jellyfish
+scikit-image
+pydot

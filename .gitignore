@@ -1,0 +1,63 @@
+﻿# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+config/*.yaml
+config/*.yml
+
+# Benchmark datasets and large files
+data/
+*.zip
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Generated experiment outputs
+evaluation_results/
+evaluations/
+logs/
+workspace/
+tf_check/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Additional sensitive MetaGPT configurations
+**/config2.yaml
+**/tests/config2.yaml
+
+# Generated MetaGPT build files
+MetaGPT/build/
+MetaGPT/dist/
+MetaGPT/*.egg-info/
+
+# Backup and temporary files
+*.bak
+*.backup
+*.old
+*.tmp
+*.before_*
+*before_retry*
+*before_check*
+
+# Extracted ground-truth outputs (keep locally)
+gt_extract/
+
+# macOS metadata files
+._*
+__MACOSX/
